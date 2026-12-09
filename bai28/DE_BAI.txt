@@ -1,0 +1,5 @@
+Bài 28: Argparse tham số
+tao_parser(): trả về argparse.ArgumentParser nhận tham số vị trí so_luong (int), tùy chọn --don-gia (float, bắt buộc), --giam (float, mặc định 0).
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai28.
+Khi hoàn thành: Ran 4 tests, OK.

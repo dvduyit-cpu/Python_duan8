@@ -1,0 +1,5 @@
+Bài 20: Quản lý lớp SinhVien
+Lớp SinhVien(ma, ten, diem) có thuộc tính ma, ten, diem và phương thức dat(muc=5) trả về bool. Điểm ngoài 0–10 phát sinh ValueError khi khởi tạo.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai20.
+Khi hoàn thành: Ran 4 tests, OK.

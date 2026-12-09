@@ -1,0 +1,5 @@
+Bài 23: Đọc bảng điểm CSV
+doc_diem(duong_dan): đọc CSV UTF-8 (chấp nhận BOM), cột ma,diem; trả về dict mã → điểm float; điểm sai kiểu phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai23.
+Khi hoàn thành: Ran 3 tests, OK.

@@ -1,0 +1,5 @@
+Bài 26: Đọc cấu hình INI
+doc_muc_dat(duong_dan): đọc [thi], khóa muc_dat kiểu float; mặc định 5.0 nếu thiếu tệp, section hoặc khóa; giá trị sai kiểu phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai26.
+Khi hoàn thành: Ran 3 tests, OK.

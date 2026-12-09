@@ -1,0 +1,5 @@
+Bài 25: Thống kê thư mục
+thong_ke(thu_muc): trả về dict với khóa txt, csv, json, đếm file trực tiếp (không đếm thư mục hoặc file con); không phân biệt hoa thường.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai25.
+Khi hoàn thành: Ran 3 tests, OK.

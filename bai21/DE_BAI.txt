@@ -1,0 +1,5 @@
+Bài 21: Đếm dòng tệp TXT
+dem_dong(duong_dan): đếm mọi dòng, kể cả dòng trống; tệp không tồn tại giữ nguyên FileNotFoundError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai21.
+Khi hoàn thành: Ran 3 tests, OK.

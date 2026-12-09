@@ -1,0 +1,5 @@
+Bài 12: Diện tích hình chữ nhật
+dien_tich(dai, rong): trả về tích hai kích thước; nếu kích thước không dương thì phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai12.
+Khi hoàn thành: Ran 4 tests, OK.

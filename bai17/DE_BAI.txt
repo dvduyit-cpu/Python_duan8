@@ -1,0 +1,5 @@
+Bài 17: Lọc điểm đạt
+loc_diem(diem, muc=5): trả về list các điểm từ mức quy định trở lên, giữ nguyên thứ tự.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai17.
+Khi hoàn thành: Ran 3 tests, OK.

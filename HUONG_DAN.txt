@@ -1,0 +1,7 @@
+20 BÀI LUYỆN KIỂM THỬ CHƯƠNG 8
+Giải nén, mở từng thư mục bai11 đến bai30 trong VS Code.
+Chỉ sửa nghiepvu.py. Không sửa test_nghiepvu.py.
+Chạy python -m unittest -v (hoặc py -m unittest -v).
+Tester tự tạo dữ liệu tạm và dọn dẹp, không cần tạo CSV/JSON trước.
+Ban đầu ERROR là bình thường vì khung chưa được cài đặt.
+Không cần pip install: dùng unittest thư viện chuẩn.

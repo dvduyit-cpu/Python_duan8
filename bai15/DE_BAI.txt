@@ -1,0 +1,5 @@
+Bài 15: Xếp loại điểm
+xep_loai(diem): từ 8 đến 10 Giỏi; từ 6.5 đến dưới 8 Khá; từ 5 đến dưới 6.5 Trung bình; dưới 5 Chưa đạt; ngoài 0–10 phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai15.
+Khi hoàn thành: Ran 5 tests, OK.

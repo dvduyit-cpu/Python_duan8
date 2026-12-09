@@ -1,0 +1,5 @@
+Bài 16: Tính trung bình
+trung_binh(diem): trả về trung bình danh sách; danh sách rỗng phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai16.
+Khi hoàn thành: Ran 3 tests, OK.

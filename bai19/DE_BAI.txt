@@ -1,0 +1,5 @@
+Bài 19: Tính tiền mua hàng
+tinh_tien(so_luong, don_gia, giam=0): trả về tiền sau giảm theo phần trăm; số lượng và đơn giá không âm, giảm từ 0 đến 100, sai thì ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai19.
+Khi hoàn thành: Ran 4 tests, OK.

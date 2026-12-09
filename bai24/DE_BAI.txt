@@ -1,0 +1,5 @@
+Bài 24: Lưu và đọc JSON
+luu_json(duong_dan, du_lieu): ghi JSON UTF-8 giữ tiếng Việt; doc_json(duong_dan): đọc và trả lại dữ liệu; JSON sai cú pháp phát sinh json.JSONDecodeError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai24.
+Khi hoàn thành: Ran 3 tests, OK.

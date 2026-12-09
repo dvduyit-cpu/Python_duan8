@@ -1,0 +1,5 @@
+Bài 18: Thống kê tần suất
+tan_suat(ds): trả về dictionary đếm số lần xuất hiện của mỗi phần tử.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai18.
+Khi hoàn thành: Ran 3 tests, OK.

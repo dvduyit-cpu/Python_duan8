@@ -1,0 +1,5 @@
+Bài 13: Kiểm tra số chẵn
+la_so_chan(n): trả về True nếu n chẵn, False nếu lẻ.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai13.
+Khi hoàn thành: Ran 3 tests, OK.

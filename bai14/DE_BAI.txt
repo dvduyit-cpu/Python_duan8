@@ -1,0 +1,5 @@
+Bài 14: Chuẩn hóa họ tên
+chuan_hoa(ho_ten): bỏ khoảng trắng thừa ở hai đầu và giữa các từ, viết hoa đầu mỗi từ.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai14.
+Khi hoàn thành: Ran 3 tests, OK.

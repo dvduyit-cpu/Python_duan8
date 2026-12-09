@@ -1,0 +1,5 @@
+Bài 30: Dự án quản lý điểm CLI
+main(argv): xử lý lệnh them MA TEN DIEM --file PATH (thêm vào CSV ma,ten,diem, tự ghi tiêu đề nếu tệp mới), thongke --file PATH (in chính xác Số sinh viên: N và Điểm trung bình: X.XX; rỗng là 0.00). Trả 0 khi thành công; điểm ngoài 0–10 hoặc mã trùng trả 1, không ghi thêm. Không chạy main tự động khi import.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai30.
+Khi hoàn thành: Ran 4 tests, OK.

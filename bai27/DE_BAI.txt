@@ -1,0 +1,5 @@
+Bài 27: Kiểm tra ghi log
+kiem_tra_diem(diem, logger): điểm 0–10 trả True và ghi INFO với nội dung “Điểm hợp lệ”; ngoài khoảng trả False và ghi ERROR với nội dung “Điểm không hợp lệ”. Dùng logger được truyền vào.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai27.
+Khi hoàn thành: Ran 3 tests, OK.

@@ -1,0 +1,5 @@
+Bài 29: CLI có lệnh con
+tao_parser(): parser có sub-command bắt buộc, dest=lenh; them nhận ten (chuỗi), --diem (float bắt buộc); danhsach nhận --dat (store_true, mặc định False).
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai29.
+Khi hoàn thành: Ran 4 tests, OK.

@@ -1,0 +1,5 @@
+Bài 22: Ghi nối công việc
+them_viec(duong_dan, ten): thêm tên đã bỏ khoảng trắng hai đầu vào cuối TXT UTF-8, mỗi việc một dòng; tên rỗng phát sinh ValueError.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai22.
+Khi hoàn thành: Ran 3 tests, OK.

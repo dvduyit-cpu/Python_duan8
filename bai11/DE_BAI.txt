@@ -1,0 +1,5 @@
+Bài 11: Tính tổng hai số
+tinh_tong(a, b): trả về tổng hai số.
+
+Chỉ sửa nghiepvu.py. Chạy python -m unittest -v trong thư mục bai11.
+Khi hoàn thành: Ran 3 tests, OK.
